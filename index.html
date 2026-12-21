@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
-<meta name="data-app-snapshot-sha256" content="d7cb6d13ebeaaf5d72a4c13cdfd3b758b8b5633575211385f1b863fa5fa5ee82">
+<meta name="data-app-snapshot-sha256" content="308fb4dab81d6a51f5c6bec952393eb4ab93a3736406c5fa1872e1c2898ac668">
 <meta name="data-app-chart-delivery" content="bundled">
 <meta name="data-app-runtime-sha256" content="916b94ce943116be361cec379e4d341661a4f1f18fee2be142cab27bacd2fa02">
 <meta name="data-app-bootstrap" content="deferred-content-v1">
@@ -34,7 +34,7 @@
 <script type="application/json" id="data-app-reviewed-snapshot">{
   "surface": "dashboard",
   "title": "Dashboard Penerbitan UiTM Perak",
-  "generatedAt": "2026-12-08T10:22:51.790497+00:00",
+  "generatedAt": "2026-12-21T04:17:27.242063+00:00",
   "status": "reviewed",
   "buildStatus": "complete",
   "filters": [
@@ -29827,10 +29827,10 @@
       "source": {
         "label": "RMU · Data Penerbitan, November 2026",
         "files": [
-          "Pub_Perak_Nov2026(1).xlsx"
+          "Pub_Perak_Nov2026(2).xlsx"
         ],
         "sheet": "Pub_Perak_Sept2026",
-        "executedAt": "2026-12-08T10:22:51.790497+00:00",
+        "executedAt": "2026-12-21T04:17:27.242063+00:00",
         "coverage": {
           "start": "2026-01-01",
           "end": "2026-11-30"
@@ -29864,7 +29864,7 @@
         "evidenceFlow": [
           {
             "title": "Fail November yang dibekalkan",
-            "detail": "Pub_Perak_Nov2026(1).xlsx, helaian Pub_Perak_Sept2026 (nama tab asal dikekalkan dalam fail). 2,764 baris data Perak; tempoh penerbitan Januari–November 2026."
+            "detail": "Pub_Perak_Nov2026(2).xlsx, helaian Pub_Perak_Sept2026 (nama tab asal dikekalkan dalam fail). 2,764 baris data Perak; tempoh penerbitan Januari–November 2026."
           },
           {
             "title": "Kiraan",
@@ -96225,10 +96225,10 @@
       "source": {
         "label": "RMU · Data Penerbitan, November 2026",
         "files": [
-          "Pub_Perak_Nov2026(1).xlsx"
+          "Pub_Perak_Nov2026(2).xlsx"
         ],
         "sheet": "Pub_Perak_Sept2026",
-        "executedAt": "2026-12-08T10:22:51.790497+00:00",
+        "executedAt": "2026-12-21T04:17:27.242063+00:00",
         "coverage": {
           "start": "2026-01-01",
           "end": "2026-11-30"
@@ -96262,7 +96262,7 @@
         "evidenceFlow": [
           {
             "title": "Fail November yang dibekalkan",
-            "detail": "Pub_Perak_Nov2026(1).xlsx, helaian Pub_Perak_Sept2026 (nama tab asal dikekalkan dalam fail). 2,764 baris data Perak; tempoh penerbitan Januari–November 2026."
+            "detail": "Pub_Perak_Nov2026(2).xlsx, helaian Pub_Perak_Sept2026 (nama tab asal dikekalkan dalam fail). 2,764 baris data Perak; tempoh penerbitan Januari–November 2026."
           },
           {
             "title": "Kiraan",
@@ -96732,7 +96732,7 @@ function AuthorSummary(){
    })
    , jsxRuntime.jsxs('div', { className: "rmu-pagination", children: [jsxRuntime.jsxs('span', { children: [summary.length?currentPage*12+1:0, "–", Math.min((currentPage+1)*12,summary.length), " daripada "  , summary.length, " nama" ]}), jsxRuntime.jsx('button', { disabled: !currentPage, onClick: ()=>setPage(currentPage-1), children: "Sebelumnya"}), jsxRuntime.jsxs('span', { children: [currentPage+1, " / "  , pages]}), jsxRuntime.jsx('button', { disabled: currentPage>=pages-1, onClick: ()=>setPage(currentPage+1), children: "Seterusnya"})]})
   ]})})
-  , jsxRuntime.jsxs('footer', { className: "rmu-footer", children: [jsxRuntime.jsx('strong', { children: "Asas kiraan" }), jsxRuntime.jsx('p', { children: "Sumber: Pub_Perak_Nov2026(1).xlsx, data November 2026; NEGERI = PERAK. Semua 2,764 rekod pengarang melibatkan 590 nama dikekalkan untuk ringkasan ini. UiTM First Author dan Corresponding Author digabungkan. Tajuk sama boleh dikira bagi beberapa pengarang; rekod berulang dalam sumber asal turut dikekalkan. Fakulti dan kampus menunjukkan semua nilai berbeza bagi setiap nama dalam pilihan semasa."                                                        }), jsxRuntime.jsx('span', { children: "Dihasilkan oleh RMU · UiTM Cawangan Perak"      })]})
+  , jsxRuntime.jsxs('footer', { className: "rmu-footer", children: [jsxRuntime.jsx('strong', { children: "Asas kiraan" }), jsxRuntime.jsx('p', { children: "Sumber: Pub_Perak_Nov2026(2).xlsx, data November 2026; NEGERI = PERAK. Semua 2,764 rekod pengarang melibatkan 590 nama dikekalkan untuk ringkasan ini. UiTM First Author dan Corresponding Author digabungkan. Tajuk sama boleh dikira bagi beberapa pengarang; rekod berulang dalam sumber asal turut dikekalkan. Fakulti dan kampus menunjukkan semua nilai berbeza bagi setiap nama dalam pilihan semasa."                                                        }), jsxRuntime.jsx('span', { children: "Dihasilkan oleh RMU · UiTM Cawangan Perak"      })]})
  ]});
 }
 
@@ -96778,7 +96778,7 @@ function OverviewContent(){
   , jsxRuntime.jsxs(dataApp.DataComponent, { id: "rmu-publication-list", queryId: q, variant: "card", kind: "table", title: "Senarai penerbitan" , sourceRows: rows, displayRows: rows, scopeFilters: scopeFilters, description: "Carian dalam jadual sahaja. Muat turun Excel merangkumi semua rekod yang sepadan dengan penapis di atas."               , headerControls: jsxRuntime.jsxs('button', { className: "rmu-download", onClick: ()=>downloadExcel(rows), disabled: !rows.length, children: ["Muat turun Excel · "    , rows.length]}), children: [
     jsxRuntime.jsx('p', { className: "rmu-table-note", children: "Carian di bawah hanya menapis jadual. Eksport Excel mengikut enam penapis dashboard di atas."             }), jsxRuntime.jsx(dataApp.DataTable, { columns: columns, rows: rows, rowKey: "id", label: "Senarai penerbitan UiTM Perak"   ,} )
   ]})
-  , jsxRuntime.jsxs('footer', { className: "rmu-footer", children: [jsxRuntime.jsx('strong', { children: "Nota data" }), jsxRuntime.jsx('p', { children: "Sumber: Pub_Perak_Nov2026(1).xlsx, data November 2026. 2,764 rekod pengarang diringkaskan kepada 1,238 tajuk unik, dengan keutamaan CA/UiTM First Author. Tab Ringkasan Nama menggunakan semua rekod pengarang asal. Status indeks dan kuartil mengikut maklumat sumber; tiada data sitasi tersedia. “Lain-lain Penerbitan” turut merangkumi karya kreatif/pameran dan belum merupakan pengesahan kelayakan MyRA."                                                    }), jsxRuntime.jsx('span', { children: "Dihasilkan oleh RMU · UiTM Cawangan Perak"      })]})
+  , jsxRuntime.jsxs('footer', { className: "rmu-footer", children: [jsxRuntime.jsx('strong', { children: "Nota data" }), jsxRuntime.jsx('p', { children: "Sumber: Pub_Perak_Nov2026(2).xlsx, data November 2026. 2,764 rekod pengarang diringkaskan kepada 1,238 tajuk unik, dengan keutamaan CA/UiTM First Author. Tab Ringkasan Nama menggunakan semua rekod pengarang asal. Status indeks dan kuartil mengikut maklumat sumber; tiada data sitasi tersedia. “Lain-lain Penerbitan” turut merangkumi karya kreatif/pameran dan belum merupakan pengesahan kelayakan MyRA."                                                    }), jsxRuntime.jsx('span', { children: "Dihasilkan oleh RMU · UiTM Cawangan Perak"      })]})
  ]});
 }
 
